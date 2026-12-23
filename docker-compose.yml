@@ -1,0 +1,7 @@
+services:
+  blablahaj:
+    build: .
+    container_name: blablahaj_bot
+    restart: unless-stopped
+    env_file:
+      - .env
